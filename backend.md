@@ -132,7 +132,7 @@
  - Get 방식의 내 공양미내역 목록 정보, PageDTO를 이용해 페이징처리 구현
 
 <details>
-<summary> 후원내역 </summary>
+<summary> 공양미내역</summary>
 
 ![마이페이지 공양미내역](https://github.com/coder-juyeon/simbongsa/assets/122768623/e4de415a-0bd7-4397-8c73-ece6b38e2e93)
 
