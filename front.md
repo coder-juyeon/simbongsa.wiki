@@ -3,55 +3,41 @@
 ![김주연 퍼블리싱_진행도](https://github.com/coder-juyeon/simbongsa/assets/122768623/0c1bfda0-746c-4eda-8d2e-ea43e9ac0c84)
 
 ## ✔️ 메인페이지
- - 창고를 등록하기 위한 페이지
- - 창고제목, 소유주, 핸드폰번호, 창고사이즈, 창고주소, 창고상세주소, 창고 사진 첨부 입력받음
+ - 상단배너, 중간배너, 최신 봉사활동, 심청이 랭킹, 인기게시판, 인기 펀딩
 
 ### 📷 View
 <details>
-<summary> 창고등록페이지 </summary>
+<summary> 메인페이지 </summary>
 
-![퍼블리싱 창고등록페이지](https://user-images.githubusercontent.com/122768623/235556807-a2812ed9-2bb1-41bd-8f31-bb60db407043.png)
+![메인페이지 메인](https://github.com/coder-juyeon/simbongsa/assets/122768623/0c0e0a16-085e-4eeb-8616-be8da11bfae1)
 
 </details>
 
 ***
 
-## ✔️ FAQ
- - 자주하는 질문 목록에서 원하는 내용 클릭시 슬라이드로 상세보기 기능 제공
+## ✔️ 복지센터검색페이지
+ - 지역별로 검색 필터 기능 제공
 
 ### 📷 View
 <details>
-<summary> FAQ</summary>
+<summary> 복지센터검색페이지 </summary>
 
-![퍼블리싱 FAQ](https://user-images.githubusercontent.com/122768623/235557104-92f1e62d-2b62-4dbf-9405-e62a0f3834a5.png)
+![복지센터 검색페이지](https://github.com/coder-juyeon/simbongsa/assets/122768623/536d6c03-0cc7-424f-b7af-bfe9bceaa49c)
 
 </details>
 
 ***
 
-## ✔️ 문의하기
- - 문의할 제목과 5000자 이내의 내용 작성
- - 최대 8장 까지 파일 첨부 기능 제공
+## ✔️ 서비스소개페이지
+ - 심봉사 웹사이트 가이드 제공
 
 ### 📷 View
 <details>
-<summary> 문의하기</summary>
+<summary> 서비스소개페이지 전체 </summary>
 
-![퍼블리싱 문의하기](https://user-images.githubusercontent.com/122768623/235557413-4ead1dc3-1b2d-4995-81b1-77697d19faaf.png)
-
-</details>
-
-***
-
-## ✔️ 서비스 이용안내 페이지
- - 창고 규격과 규격별 가격, 서비스 이용시 안내사항 제공
-
-### 📷 View
-<details>
-<summary> 서비스 이용안내 페이지</summary>
-
-![퍼블리싱 서비스이용안내페이지](https://user-images.githubusercontent.com/122768623/235557566-7e6af670-7b52-4f60-8706-eaee3aa8ee8d.png)
+![서비스소개페이지 전체](https://github.com/coder-juyeon/simbongsa/assets/122768623/381a7295-3263-49c3-907a-5e6b4e8f182b)
 
 </details>
+
 
 ***
