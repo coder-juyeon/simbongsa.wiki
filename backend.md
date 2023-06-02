@@ -1,6 +1,6 @@
 # 로그인, 회원가입, 비밀번호찾기, 마이페이지
 ## ✔️ 백엔드 진행률
-![짐캐리 백엔드진행도_김주연개인](https://user-images.githubusercontent.com/122768623/235558251-d7c934ea-6299-4e14-b0d5-578e06083320.jpg)
+![김주연 백엔드_진행도](https://github.com/coder-juyeon/simbongsa/assets/122768623/ef84e5d6-5000-4a2f-b5e7-bbd02e20dac1)
 
 ## ✔️ 로그인
  - Redis
